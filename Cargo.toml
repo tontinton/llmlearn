@@ -4,3 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+
+# Training is ~30x slower without optimizations; make plain `cargo run` usable too.
+[profile.dev]
+opt-level = 3
